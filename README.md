@@ -16,7 +16,7 @@ My recent research is Salience-Gated Slot Memory for State-Space Models (SG-SSM)
 
 | Area | Tools |
 |---|---|
-| Mobile | Flutter, Dart, Firebase |
+| Mobile | Flutter, Dart, Firebase , Swift , Kotlin |
 | Web and Backend | TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, SQLite |
 | AI / ML | Python, LightGBM, LSTM, SHAP, SMOTE, embeddings, FastEmbed, Tree-sitter |
 | Agent Systems | MCP, context engineering, codebase indexing, retrieval pipelines |
