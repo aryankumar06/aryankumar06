@@ -20,4 +20,4 @@ My recent research is Salience-Gated Slot Memory for State-Space Models (SG-SSM)
 | Web and Backend | TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, SQLite |
 | AI / ML | Python, LightGBM, LSTM, SHAP, SMOTE, embeddings, FastEmbed, Tree-sitter |
 | Agent Systems | MCP, context engineering, codebase indexing, retrieval pipelines |
-| Cloud and Infra | AWS, GCP, Docker, Kubernetes, Git, GitHub |
+| Cloud and Infra | AWS, Terraform, GCP, Docker, Kubernetes, Git, GitHub |
