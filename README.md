@@ -1,10 +1,10 @@
 # Hey, This is Aaryan
-<!-- Aaryan profile banner -->
+<!-- Aaryan animated pixel-art banner -->
 <p align="center">
   <a href="https://github.com/aryankumar06">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryankumar06/aryankumar06/main/aaryan-exe/banner-dark.jpg">
-      <img alt="Pixel-art developer working at a wooden desk in rolling green hills" src="https://raw.githubusercontent.com/aryankumar06/aryankumar06/main/aaryan-exe/banner-light.jpg" width="830">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryankumar06/aryankumar06/main/aaryan-exe/banner-dark.svg">
+      <img alt="Animated pixel-art developer working at a wooden desk in rolling green hills" src="https://raw.githubusercontent.com/aryankumar06/aryankumar06/main/aaryan-exe/banner-light.svg" width="830">
     </picture>
   </a>
 </p>
